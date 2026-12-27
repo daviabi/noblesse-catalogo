@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOBLESSE — Catálogo Oficial de Moda Masculina | Barquisimeto</title>
+  <meta name="description" content="Tienda de moda masculina en Barquisimeto con envíos a toda Venezuela. Pantalones semi-casuales de calce perfecto, tirantes, corbatines y corbatas de diseño." />
+  <meta property="og:title" content="NOBLESSE — Tienda de Moda Masculina" />
+  <meta property="og:description" content="Pantalones semi-casuales, tirantes y corbatas de diseño · Barquisimeto · Envíos a toda Venezuela." />
+  <meta property="og:image" content="img/outfit_evento.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --surface: #12151e;
+      --surface-2: #181c27;
+      --border: #252b3b;
+      --gold: #d4af37;
+      --gold-soft: rgba(212, 175, 55, 0.14);
+      --gold-border: rgba(212, 175, 55, 0.42);
+      --text: #f5f1e8;
+      --muted: #9aa3b5;
+      --whatsapp: #25d366;
+      --whatsapp-dark: #16a34a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+      padding-bottom: 92px;
+    }
+
+    /* HEADER */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(11, 13, 18, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1180px; margin: 0 auto; padding: 12px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; color: var(--text); }
+    .brand img {
+      width: 42px; height: 42px; border-radius: 50%; object-fit: cover;
+      border: 1.5px solid var(--gold-border);
+    }
+    .brand-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 19px; font-weight: 700; letter-spacing: 2.2px; color: var(--gold);
+      line-height: 1.05;
+    }
+    .brand-sub { font-size: 10.5px; color: var(--muted); letter-spacing: 0.6px; text-transform: uppercase; }
+    .top-actions { display: flex; align-items: center; gap: 8px; }
+    .btn-ghost {
+      background: transparent; color: var(--text); border: 1px solid var(--border);
+      padding: 8px 12px; border-radius: 8px; font-size: 12px; font-weight: 600;
+      cursor: pointer; text-decoration: none; transition: 0.18s;
+    }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+    .btn-cart-top {
+      background: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold-border);
+      padding: 8px 13px; border-radius: 8px; font-size: 12px; font-weight: 700;
+      cursor: pointer; display: flex; align-items: center; gap: 6px; transition: 0.18s;
+    }
+    .btn-cart-top:hover { background: var(--gold); color: #0b0d12; }
+    .cart-badge {
+      background: var(--gold); color: #0b0d12; font-size: 11px; font-weight: 800;
+      min-width: 19px; height: 19px; border-radius: 99px;
+      display: inline-flex; align-items: center; justify-content: center; padding: 0 5px;
+    }
+
+    /* HERO */
+    .hero {
+      max-width: 1180px; margin: 0 auto; padding: 34px 18px 22px;
+      text-align: center;
+      background: radial-gradient(680px 260px at 50% 0%, rgba(212, 175, 55, 0.11), transparent 72%);
+    }
+    .eyebrow {
+      display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 2.2px;
+      text-transform: uppercase; color: var(--gold);
+      border: 1px solid var(--gold-border); background: var(--gold-soft);
+      padding: 5px 14px; border-radius: 99px; margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(28px, 5.2vw, 46px); font-weight: 700; line-height: 1.12;
+      margin-bottom: 12px; color: #ffffff;
+    }
+    .hero p {
+      max-width: 640px; margin: 0 auto 20px; color: var(--muted); font-size: 14.5px;
+    }
+    .trust-bar {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;
+      margin-bottom: 10px;
+    }
+    .trust-pill {
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 7px 13px; border-radius: 99px; font-size: 12px; color: #dbe2ef;
+    }
+
+    /* FILTERS */
+    .filters-wrap {
+      max-width: 1180px; margin: 0 auto; padding: 10px 18px 18px;
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+    }
+    .filter-btn {
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      padding: 8px 16px; border-radius: 99px; font-size: 12.5px; font-weight: 600;
+      cursor: pointer; transition: 0.18s;
+    }
+    .filter-btn:hover { border-color: var(--gold-border); color: var(--text); }
+    .filter-btn.active {
+      background: var(--gold); color: #0b0d12; border-color: var(--gold); font-weight: 700;
+    }
+
+    /* PRODUCT GRID */
+    .grid {
+      max-width: 1180px; margin: 0 auto; padding: 0 18px 34px;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(272px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; overflow: hidden; display: flex; flex-direction: column;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .card:hover { transform: translateY(-3px); border-color: var(--gold-border); }
+    .card-img-wrap {
+      position: relative; aspect-ratio: 1 / 1; background: #0e1017; overflow: hidden; cursor: zoom-in;
+    }
+    .card-img-wrap img {
+      width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s;
+    }
+    .card:hover .card-img-wrap img { transform: scale(1.04); }
+    .card-badge {
+      position: absolute; top: 11px; left: 11px;
+      background: rgba(11, 13, 18, 0.86); color: var(--gold);
+      border: 1px solid var(--gold-border); font-size: 10px; font-weight: 800;
+      letter-spacing: 0.9px; padding: 4px 9px; border-radius: 99px;
+      backdrop-filter: blur(6px);
+    }
+    .card-body { padding: 15px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .card-cat { font-size: 10.5px; text-transform: uppercase; letter-spacing: 1px; color: var(--gold); font-weight: 700; }
+    .card-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 18px; font-weight: 700; color: #fff; line-height: 1.2;
+    }
+    .card-desc { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+    .card-price { font-size: 15px; font-weight: 800; color: var(--gold); }
+
+    .opt-label { font-size: 10.5px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 5px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 5px; }
+    .pill {
+      background: var(--surface-2); color: #cbd5e1; border: 1px solid var(--border);
+      padding: 4px 9px; border-radius: 6px; font-size: 11px; font-weight: 600;
+      cursor: pointer; transition: 0.15s;
+    }
+    .pill:hover { border-color: var(--gold-border); }
+    .pill.selected { background: var(--gold-soft); color: var(--gold); border-color: var(--gold); }
+
+    .card-actions {
+      margin-top: auto; padding-top: 8px; display: grid; grid-template-columns: 1fr auto; gap: 7px;
+    }
+    .btn-wa {
+      background: var(--whatsapp-dark); color: #fff; border: none;
+      padding: 10px 12px; border-radius: 9px; font-size: 12.5px; font-weight: 700;
+      cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px;
+      transition: 0.18s;
+    }
+    .btn-wa:hover { background: #15803d; }
+    .btn-add {
+      background: var(--surface-2); color: var(--gold); border: 1px solid var(--gold-border);
+      padding: 10px 12px; border-radius: 9px; font-size: 12.5px; font-weight: 700;
+      cursor: pointer; transition: 0.18s;
+    }
+    .btn-add:hover { background: var(--gold); color: #0b0d12; }
+
+    /* INFO SECTION */
+    .info-section {
+      max-width: 1180px; margin: 10px auto 0; padding: 0 18px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px;
+    }
+    .info-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px;
+    }
+    .info-card h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      color: var(--gold); font-size: 17px; margin-bottom: 6px;
+    }
+    .info-card p { font-size: 13px; color: var(--muted); }
+
+    /* FLOATING WHATSAPP BAR */
+    .floating-bar {
+      position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+      z-index: 45; width: min(94%, 480px);
+      background: rgba(18, 21, 30, 0.96); backdrop-filter: blur(12px);
+      border: 1px solid var(--gold-border); border-radius: 14px;
+      padding: 10px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    }
+    .floating-info { font-size: 12px; color: var(--text); }
+    .floating-info small { display: block; color: var(--muted); font-size: 11px; }
+
+    /* MODAL (CART & LIGHTBOX) */
+    .modal-bg {
+      position: fixed; inset: 0; background: rgba(0, 0, 0, 0.78); z-index: 60;
+      display: none; align-items: center; justify-content: center; padding: 18px;
+    }
+    .modal-bg.open { display: flex; }
+    .modal-box {
+      background: var(--surface); border: 1px solid var(--gold-border);
+      border-radius: 14px; width: 100%; max-width: 480px; max-height: 85vh;
+      overflow-y: auto; padding: 20px;
+    }
+    .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .modal-head h2 { font-family: 'Playfair Display', Georgia, serif; color: var(--gold); font-size: 20px; }
+    .btn-x {
+      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+      width: 30px; height: 30px; border-radius: 8px; cursor: pointer; font-weight: 700;
+    }
+    .cart-item {
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13px;
+    }
+    .cart-item small { color: var(--muted); display: block; font-size: 11.5px; }
+    .lightbox-img { max-width: 92vw; max-height: 86vh; border-radius: 12px; border: 1px solid var(--gold-border); }
+
+    @media (max-width: 560px) {
+      .brand-sub { display: none; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#">
+        <img src="img/logo.jpg" alt="Noblesse Logo" />
+        <div>
+          <div class="brand-title">NOBLESSE</div>
+          <div class="brand-sub">Tienda de Moda Masculina</div>
+        </div>
+      </a>
+      <div class="top-actions">
+        <a id="igLink" class="btn-ghost" href="https://www.instagram.com/noblesse._official/" target="_blank" rel="noopener">Instagram</a>
+        <button class="btn-ghost" onclick="openSizeGuide()">Tallas</button>
+        <button class="btn-cart-top" onclick="openCart()">
+          🛍️ Pedido <span id="cartCount" class="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">Tienda de Moda Masculina · Barquisimeto</div>
+    <h1>Estilo &amp; Calce Perfecto para el Caballero Moderno</h1>
+    <p>
+      Selección exclusiva de pantalones semi-casuales, tirantes con actitud, corbatines y corbatas de diseño para uso diario, bodas, graduaciones y eventos especiales.
+    </p>
+    <div class="trust-bar">
+      <div class="trust-pill">📍 Delivery Barquisimeto &amp; Cabudare</div>
+      <div class="trust-pill">🇻🇪 Envíos a toda Venezuela (MRW · Zoom · Tealca)</div>
+      <div class="trust-pill">💳 Pago Móvil · Divisas · USDT</div>
+    </div>
+  </section>
+
+  <nav class="filters-wrap" id="filterBar"></nav>
+
+  <main class="grid" id="productGrid"></main>
+
+  <section class="info-section">
+    <div class="info-card">
+      <h3>1. Elige tus prendas</h3>
+      <p>Selecciona modelo, color y talla directamente en cada tarjeta. Puedes pedir una pieza o armar tu combo completo.</p>
+    </div>
+    <div class="info-card">
+      <h3>2. Confirma por WhatsApp</h3>
+      <p>Al tocar «Pedir por WhatsApp» se abre nuestro chat con tu selección exacta para confirmarte disponibilidad y precio al instante.</p>
+    </div>
+    <div class="info-card">
+      <h3>3. Recibe rápido y seguro</h3>
+      <p>Entrega coordinada en Barquisimeto y Cabudare, o envío asegurado en 24–48h a cualquier ciudad de Venezuela.</p>
+    </div>
+  </section>
+
+  <div class="floating-bar">
+    <div class="floating-info">
+      <strong id="floatTitle">¿Listo para tu pedido?</strong>
+      <small id="floatSub">Atención directa por WhatsApp · 0414-5353253</small>
+    </div>
+    <button class="btn-wa" id="floatActionBtn" onclick="sendCartOrDirect()">📲 WhatsApp</button>
+  </div>
+
+  <!-- MODAL CARRITO -->
+  <div class="modal-bg" id="cartModal" onclick="if(event.target===this) closeCart()">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2>Tu Lista de Pedido</h2>
+        <button class="btn-x" onclick="closeCart()">✕</button>
+      </div>
+      <div id="cartItems"></div>
+      <div style="margin-top:16px; display:flex; gap:8px;">
+        <button class="btn-ghost" style="flex:0 0 auto;" onclick="clearCart()">Vaciar</button>
+        <button class="btn-wa" style="flex:1;" onclick="checkoutWhatsApp()">📲 Enviar Pedido por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL GUÍA DE TALLAS -->
+  <div class="modal-bg" id="sizeModal" onclick="if(event.target===this) closeSizeGuide()">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2>Guía Rápida de Tallas</h2>
+        <button class="btn-x" onclick="closeSizeGuide()">✕</button>
+      </div>
+      <p style="font-size:13px; color:var(--muted); margin-bottom:12px;">
+        Nuestros pantalones semi-casuales manejan corte slim moderno. Si dudas entre dos tallas, escríbenos por WhatsApp con tu estatura y peso y te asesoramos al instante.
+      </p>
+      <table style="width:100%; border-collapse:collapse; font-size:12.5px; text-align:center;">
+        <thead>
+          <tr style="border-bottom:1px solid var(--gold-border); color:var(--gold);">
+            <th style="padding:7px;">Talla</th><th style="padding:7px;">Cintura (cm)</th><th style="padding:7px;">Equivalencia</th>
+          </tr>
+        </thead>
+        <tbody style="color:#dbe2ef;">
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:7px;">28</td><td>72 – 76 cm</td><td>XS / S</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:7px;">30</td><td>77 – 81 cm</td><td>S</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:7px;">32</td><td>82 – 86 cm</td><td>M</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:7px;">34</td><td>87 – 91 cm</td><td>L</td></tr>
+          <tr style="border-bottom:1px solid var(--border);"><td style="padding:7px;">36</td><td>92 – 97 cm</td><td>XL</td></tr>
+          <tr><td style="padding:7px;">38</td><td>98 – 103 cm</td><td>XXL</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:12px; color:var(--gold); margin-top:12px;">
+        • Tirantes y Corbatines: 100% ajustables en talla <strong>Adulto</strong> y talla <strong>Niño</strong>.
+      </p>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="modal-bg" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightboxImg" class="lightbox-img" src="" alt="Vista ampliada" />
+  </div>
+
+  <script src="productos.js"></script>
+  <script>
+    const CFG = window.NOBLESSE_CONFIG;
+    const PRODUCTS = window.NOBLESSE_PRODUCTS;
+    const selections = {};
+    const cart = [];
+    let currentCat = "todos";
+
+    PRODUCTS.forEach(p => {
+      selections[p.id] = { color: p.colors[0], size: p.sizes[0] };
+    });
+
+    const CATEGORIES = [
+      { id: "todos", label: `Todos (${PRODUCTS.length})` },
+      { id: "pantalones", label: "Pantalones" },
+      { id: "tirantes", label: "Tirantes & Corbatines" },
+      { id: "corbatas", label: "Corbatas" },
+      { id: "combos", label: "Combos Eventos" },
+    ];
+
+    function renderFilters() {
+      const bar = document.getElementById("filterBar");
+      bar.innerHTML = CATEGORIES.map(c =>
+        `<button class="filter-btn ${c.id === currentCat ? 'active' : ''}" onclick="setCat('${c.id}')">${c.label}</button>`
+      ).join("");
+    }
+
+    function setCat(cat) {
+      currentCat = cat;
+      renderFilters();
+      renderProducts();
+    }
+
+    function pickOpt(pid, field, val) {
+      selections[pid][field] = val;
+      renderProducts();
+    }
+
+    function openLightbox(src) {
+      document.getElementById("lightboxImg").src = src;
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function waUrl(text) {
+      return `https://wa.me/${CFG.whatsappNumber}?text=${encodeURIComponent(text)}`;
+    }
+
+    function orderSingle(pid) {
+      const p = PRODUCTS.find(x => x.id === pid);
+      const sel = selections[pid];
+      const msg = `Hola Noblesse 👋 Vi su catálogo web y me interesa:\n• ${p.name}\n• Color: ${sel.color}\n• Talla: ${sel.size}\n\n¿Me confirmas disponibilidad y precio?`;
+      window.open(waUrl(msg), "_blank");
+    }
+
+    function addToCart(pid) {
+      const p = PRODUCTS.find(x => x.id === pid);
+      const sel = selections[pid];
+      cart.push({ id: pid, name: p.name, color: sel.color, size: sel.size });
+      updateCartUI();
+    }
+
+    function removeFromCart(idx) {
+      cart.splice(idx, 1);
+      updateCartUI();
+      renderCartModal();
+    }
+
+    function clearCart() {
+      cart.length = 0;
+      updateCartUI();
+      renderCartModal();
+    }
+
+    function updateCartUI() {
+      document.getElementById("cartCount").textContent = cart.length;
+      const ft = document.getElementById("floatTitle");
+      const fs = document.getElementById("floatSub");
+      const fb = document.getElementById("floatActionBtn");
+      if (cart.length > 0) {
+        ft.textContent = `${cart.length} artículo(s) en tu pedido`;
+        fs.textContent = "Toca para revisar o enviar por WhatsApp";
+        fb.textContent = `🛍️ Ver Pedido (${cart.length})`;
+      } else {
+        ft.textContent = "¿Buscas asesoría o precios?";
+        fs.textContent = "Atención directa por WhatsApp · 0414-5353253";
+        fb.textContent = "📲 WhatsApp";
+      }
+    }
+
+    function sendCartOrDirect() {
+      if (cart.length > 0) {
+        openCart();
+      } else {
+        window.open(waUrl("Hola Noblesse 👋 Estoy viendo su catálogo web y quiero consultar precios y tallas disponibles."), "_blank");
+      }
+    }
+
+    function renderCartModal() {
+      const el = document.getElementById("cartItems");
+      if (cart.length === 0) {
+        el.innerHTML = `<p style="color:var(--muted); font-size:13px; padding:12px 0;">Aún no has agregado artículos. Toca <strong>+ Pedido</strong> en cualquier prenda para armar tu combo.</p>`;
+        return;
+      }
+      el.innerHTML = cart.map((it, i) => `
+        <div class="cart-item">
+          <div>
+            <strong>${it.name}</strong>
+            <small>Color: ${it.color} · Talla: ${it.size}</small>
+          </div>
+          <button class="btn-x" onclick="removeFromCart(${i})">✕</button>
+        </div>
+      `).join("");
+    }
+
+    function openCart() { renderCartModal(); document.getElementById("cartModal").classList.add("open"); }
+    function closeCart() { document.getElementById("cartModal").classList.remove("open"); }
+    function openSizeGuide() { document.getElementById("sizeModal").classList.add("open"); }
+    function closeSizeGuide() { document.getElementById("sizeModal").classList.remove("open"); }
+
+    function checkoutWhatsApp() {
+      if (cart.length === 0) { sendCartOrDirect(); return; }
+      const lines = cart.map((it, i) => `${i + 1}. ${it.name} — Color: ${it.color} | Talla: ${it.size}`);
+      const msg = `Hola Noblesse 👋 Quiero consultar disponibilidad y precio de este pedido desde su catálogo web:\n\n${lines.join("\n")}\n\n¡Gracias!`;
+      window.open(waUrl(msg), "_blank");
+    }
+
+    function renderProducts() {
+      const list = currentCat === "todos" ? PRODUCTS : PRODUCTS.filter(p => p.category === currentCat);
+      const grid = document.getElementById("productGrid");
+      grid.innerHTML = list.map(p => {
+        const sel = selections[p.id];
+        return `
+          <article class="card">
+            <div class="card-img-wrap" onclick="openLightbox('${p.image}')">
+              <img src="${p.image}" alt="${p.name}" loading="lazy" />
+              <span class="card-badge">${p.badge}</span>
+            </div>
+            <div class="card-body">
+              <div class="card-cat">${p.categoryLabel}</div>
+              <h2 class="card-title">${p.name}</h2>
+              <p class="card-desc">${p.description}</p>
+              <div class="card-price">${p.price}</div>
+
+              <div>
+                <div class="opt-label">Color:</div>
+                <div class="pills">
+                  ${p.colors.map(c => `<button class="pill ${sel.color === c ? 'selected' : ''}" onclick="pickOpt('${p.id}','color','${c.replace(/'/g, "\\'")}')">${c}</button>`).join("")}
+                </div>
+              </div>
+
+              <div>
+                <div class="opt-label">Talla:</div>
+                <div class="pills">
+                  ${p.sizes.map(s => `<button class="pill ${sel.size === s ? 'selected' : ''}" onclick="pickOpt('${p.id}','size','${s.replace(/'/g, "\\'")}')">${s}</button>`).join("")}
+                </div>
+              </div>
+
+              <div class="card-actions">
+                <button class="btn-wa" onclick="orderSingle('${p.id}')">📲 Pedir por WhatsApp</button>
+                <button class="btn-add" onclick="addToCart('${p.id}')">+ Pedido</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    renderFilters();
+    renderProducts();
+    updateCartUI();
+  </script>
+</body>
+</html>
